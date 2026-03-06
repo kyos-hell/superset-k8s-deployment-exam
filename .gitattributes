@@ -1,0 +1,10 @@
+# Force LF pour tous les fichiers texte (Linux/Kubernetes — pas de CRLF)
+* text=auto eol=lf
+
+# Fichiers binaires — pas de conversion
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.gz binary
+*.zip binary

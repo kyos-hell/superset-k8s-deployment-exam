@@ -1,0 +1,77 @@
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Kubernetes
+kubeconfig
+*.kubeconfig
+secrets.yaml
+*-secret.yaml
+
+# Logs
+*.log
+logs/
+*.out
+
+# Backups
+*.bak
+*.backup
+backups/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Data directories (but keep structure)
+data/postgres/*
+!data/postgres/.keep
+data/redis/*
+!data/redis/.keep
+
+# Node modules (if using any build)
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# SQL dumps
+*.sql.gz
+*.dump
+*.backup
+
+# Helm charts (if added)
+Chart.lock
+/charts/*/charts/
+/charts/*/tmpcharts/
+
+# kubeconfig from different machines
+kubeconfigs/
+!kubeconfigs/.keep
+
+# Generated files
+generated/
+build/
+dist/
+
+# Docker
+.dockerignore

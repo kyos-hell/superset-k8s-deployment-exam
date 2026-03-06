@@ -1,0 +1,34 @@
+# Kind Cluster Configuration
+# Cluster for Apache Superset with HA Support
+
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: superset-cluster
+
+nodes:
+  # Control Plane
+  - role: control-plane
+    image: kindest/node:v1.27.3
+    extraPortMappings:
+      - containerPort: 80
+        hostPort: 80
+        protocol: TCP
+      - containerPort: 443
+        hostPort: 443
+        protocol: TCP
+      - containerPort: 8088
+        hostPort: 8088
+        protocol: TCP
+
+  # Worker Node 1
+  - role: worker
+    image: kindest/node:v1.27.3
+
+  # Worker Node 2
+  - role: worker
+    image: kindest/node:v1.27.3
+
+# Networking
+networking:
+  podSubnet: "10.244.0.0/16"
+  serviceSubnet: "10.96.0.0/12"

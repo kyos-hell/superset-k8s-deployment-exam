@@ -1,0 +1,15 @@
+# Scripts placeholder
+
+Les scripts de déploiement seront créés lors de la phase de déploiement.
+
+## Scripts à créer:
+
+1. `01-install-dependencies.sh` - Installer Docker, kubectl, Kind
+2. `02-install-postgresql.sh` - Installer PostgreSQL
+3. `02-configure-postgresql.sh` - Configurer PostgreSQL
+4. `03-create-kind-cluster.sh` - Créer le cluster Kind
+5. `04-deploy-superset.sh` - Déployer Superset
+6. `05-create-demo-dashboard.sh` - Créer le dashboard de démo
+7. `cleanup.sh` - Nettoyer/détruire les ressources
+8. `backup-superset.sh` - Sauvegarder Superset
+9. `health-check.sh` - Vérifier l'état des composants
